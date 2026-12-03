@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siap Siaga Gunung Merapi | Media Pembelajaran Geografi SMA</title>
+  <!-- Maksimal 2 jenis huruf sesuai kaidah desain grafis slide -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGASI SIDEBAR (10 ANATOMI WEBSITE PEMBELAJARAN) -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <span class="badge-mapel">Geografi Kelas XI · Fase F</span>
+      <h1>Siap Siaga Merapi</h1>
+      <p class="url-sim">localhost/siap-siaga-merapi</p>
+    </div>
+
+    <!-- Alur Belajar 4 Tahap sesuai Slide 1 -->
+    <div class="learning-flow">
+      <span class="flow-label">Alur Belajar:</span>
+      <div class="flow-pills">
+        <span class="pill active" id="flow-pahami">1. Pahami</span>
+        <span class="pill" id="flow-selidiki">2. Selidiki</span>
+        <span class="pill" id="flow-berlatih">3. Berlatih</span>
+        <span class="pill" id="flow-uji">4. Uji</span>
+      </div>
+    </div>
+
+    <nav class="nav-menu" aria-label="Navigasi Anatomi Pembelajaran">
+      <button class="nav-btn active" data-target="beranda">1. Beranda</button>
+      <button class="nav-btn" data-target="tujuan">2. Identitas & Tujuan</button>
+      <button class="nav-btn" data-target="peta-konsep">3. Peta Konsep</button>
+      <button class="nav-btn" data-target="materi">4. Materi & Slide Inti</button>
+      <button class="nav-btn" data-target="multimedia">5. Multimedia & Infografis</button>
+      <button class="nav-btn" data-target="geospasial">6. Eksplorasi Geospasial</button>
+      <button class="nav-btn" data-target="aktivitas">7. Aktivitas & Investigasi</button>
+      <button class="nav-btn" data-target="evaluasi">8. Evaluasi</button>
+      <button class="nav-btn" data-target="referensi">9. Referensi & Atribusi</button>
+      <button class="nav-btn" data-target="profil">10. Profil Pengembang</button>
+    </nav>
+  </aside>
+
+  <!-- KONTEN UTAMA -->
+  <main class="main-content">
+
+    <!-- 1. BERANDA: MEMANTIK RASA INGIN TAHU LEWAT MASALAH NYATA -->
+    <section id="beranda" class="page-section active">
+      <div class="hero-card">
+        <span class="tag-hero">Anatomi 1 · Pemantik Masalah Nyata</span>
+        <h2>Mengapa Erupsi Gunung Merapi Tetap Berisiko Tinggi Meski Dipantau 24 Jam?</h2>
+        <p>
+          Gunung Merapi merupakan salah satu gunung api strato paling aktif di dunia yang dikelilingi permukiman padat di DIY dan Jawa Tengah. Selidiki bagaimana karakteristik kubah lava, alur sungai berhulu di puncak, dan zonasi Kawasan Rawan Bencana (KRB) menentukan keselamatan warga!
+        </p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="goToSection('tujuan')">Mulai Belajar →</button>
+          <button class="btn-secondary" onclick="goToSection('geospasial')">Buka Peta KRB Interaktif</button>
+        </div>
+      </div>
+
+      <!-- 3 Kartu Pintasan sesuai Wireframe Slide 1 -->
+      <div class="grid-3">
+        <div class="shortcut-card" onclick="goToSection('tujuan')">
+          <span class="card-num">01</span>
+          <h3>Tujuan Belajar</h3>
+          <p>Pahami kompetensi mitigasi dan adaptasi bencana vulkanik yang akan dicapai.</p>
+        </div>
+        <div class="shortcut-card" onclick="goToSection('peta-konsep')">
+          <span class="card-num">02</span>
+          <h3>Peta Konsep</h3>
+          <p>Lihat hubungan spasial antara tipe erupsi Merapi, zonasi KRB, dan jalur evakuasi.</p>
+        </div>
+        <div class="shortcut-card" onclick="goToSection('multimedia')">
+          <span class="card-num">03</span>
+          <h3>Audio & Infografis Pemantik</h3>
+          <p>Dengarkan narasi studi kasus erupsi dan pelajari poster status aktivitas gunung api.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. IDENTITAS DAN TUJUAN PEMBELAJARAN TERUKUR -->
+    <section id="tujuan" class="page-section">
+      <div class="section-header">
+        <span class="anatomy-badge">Anatomi 2 · Identitas & Tujuan Terukur</span>
+        <h2>Identitas Modul & Capaian Pembelajaran</h2>
+      </div>
+
+      <div class="info-box">
+        <div class="meta-grid">
+          <div><strong>Mata Pelajaran:</strong> Geografi</div>
+          <div><strong>Jenjang / Kelas:</strong> SMA / Kelas XI (Fase F)</div>
+          <div><strong>Topik:</strong> Mitigasi dan Adaptasi Bencana Vulkanik</div>
+          <div><strong>Alokasi Waktu:</strong> 2 × 45 Menit (Mandiri / Terbimbing)</div>
+        </div>
+      </div>
+
+      <h3>Tujuan Pembelajaran Terukur (Taksonomi Bloom C2–C4)</h3>
+      <p class="subtitle">Setelah mempelajari seluruh bagian website ini, peserta didik diharapkan mampu:</p>
+      <ol class="measurable-goals">
+        <li>
+          <strong>Menjelaskan (C2)</strong> karakteristik tipe erupsi Gunung Merapi (pembentukan kubah lava, awan panas guguran, dan lahar hujan) dengan benar berdasarkan data vulkanologi BPPTKG.
+        </li>
+        <li>
+          <strong>Mengklasifikasikan (C3)</strong> wilayah lereng Gunung Merapi ke dalam Kawasan Rawan Bencana (KRB) I, II, dan III serta 4 tingkat status aktivitas gunung api (Normal, Waspada, Siaga, Awas).
+        </li>
+        <li>
+          <strong>Menganalisis (C4)</strong> pola sebaran bahaya awan panas dan banjir lahar dingin sepanjang alur sungai berhulu di Merapi menggunakan peta digital KRB.
+        </li>
+        <li>
+          <strong>Merancang (C4)</strong> keputusan evakuasi mandiri dan kesiapsiagaan keluarga berbasis bukti spasial dengan skor evaluasi minimal <strong>80%</strong>.
+        </li>
+      </ol>
+      <div class="section-footer">
+        <button class="btn-primary" onclick="goToSection('peta-konsep')">Lanjut ke Peta Konsep →</button>
+      </div>
+    </section>
+
+    <!-- 3. PETA KONSEP INTERAKTIF -->
+    <section id="peta-konsep" class="page-section">
+      <div class="section-header">
+        <span class="anatomy-badge">Anatomi 3 · Peta Konsep</span>
+        <h2>Peta Konsep Mitigasi Bencana Gunung Merapi</h2>
+        <p>Klik setiap kotak konsep di bawah untuk melihat keterkaitan antar-konsep geografi sebelum masuk ke materi inti.</p>
+      </div>
+
+      <div class="concept-map">
+        <div class="concept-root">MITIGASI & ADAPTASI BENCANA GUNUNG MERAPI</div>
+        <div class="concept-branches">
+          <div class="concept-node" onclick="showConceptDetail(0)">
+            <h4>1. Karakteristik Vulkanik</h4>
+            <span>Strato · Kubah Lava · Awan Panas</span>
+          </div>
+          <div class="concept-node" onclick="showConceptDetail(1)">
+            <h4>2. Zonasi Spasial (KRB)</h4>
+            <span>KRB III · KRB II · KRB I</span>
+          </div>
+          <div class="concept-node" onclick="showConceptDetail(2)">
+            <h4>3. Status Peringatan Dini</h4>
+            <span>Level I – IV (PVMBG/BPPTKG)</span>
+          </div>
+          <div class="concept-node" onclick="showConceptDetail(3)">
+            <h4>4. Siklus Mitigasi Bencana</h4>
+            <span>Prabencana · Saat · Pascabencana</span>
+          </div>
+        </div>
+        <div class="concept-detail-box" id="concept-detail">
+          <strong>Petunjuk:</strong> Klik salah satu dari 4 cabang konsep di atas untuk menampilkan penjelasan ringkasnya.
+        </div>
+      </div>
+
+      <div class="section-footer">
+        <button class="btn-primary" onclick="goToSection('materi')">Lanjut ke Materi & Slide Inti →</button>
+      </div>
+    </section>
+
+    <!-- 4. MATERI INTI & MEDIA PROYEKSI (SLIDE RINGKAS) -->
+    <section id="materi" class="page-section">
+      <div class="section-header">
+        <span class="anatomy-badge">Anatomi 4 · Materi & Media Proyeksi</span>
+        <h2>Materi Inti: Dinamika Erupsi & Kesiapsiagaan Merapi</h2>
+      </div>
+
+      <!-- Komponen Minimal 1: Media Proyeksi / Presentasi Interaktif -->
+      <div class="slide-viewer">
+        <div class="slide-topbar">
+          <span>Media Proyeksi Ringkas Materi Inti</span>
+          <span id="slide-indicator">Slide 1 dari 4</span>
+        </div>
+        <div class="slide-body" id="slide-content">
+          <!-- Diisi dinamis oleh script.js -->
+        </div>
+        <div class="slide-controls">
+          <button class="btn-secondary" id="prev-slide" onclick="changeSlide(-1)">← Slide Sebelumnya</button>
+          <button class="btn-primary" id="next-slide" onclick="changeSlide(1)">Slide Berikutnya →</button>
+        </div>
+      </div>
+
+      <div class="section-footer">
+        <button class="btn-primary" onclick="goToSection('multimedia')">Lanjut ke Multimedia & Infografis →</button>
+      </div>
+    </section>
+
+    <!-- 5. MULTIMEDIA (2 DESAIN GRAFIS + AUDIO NARASI + TUR VIRTUAL 360) -->
+    <section id="multimedia" class="page-section">
+      <div class="section-header">
+        <span class="anatomy-badge">Anatomi 5 · Multimedia & Desain Grafis</span>
+        <h2>Infografis Terstruktur, Audio Narasi & Tur Virtual</h2>
+        <p>Menggunakan prinsip desain grafis geografi: <strong>satu warna = satu makna</strong> serta kontras tinggi.</p>
+      </div>
+
+      <!-- Audio Narasi (Komponen Minimal: 1 Audio Edukatif) -->
+      <div class="audio-box">
+        <div>
+          <h3>🎙️ Audio Narasi: Mengapa Awan Panas Merapi Disebut "Wedhus Gembel"?</h3>
+          <p class="small-muted">Durasi ±1 menit · Narasi edukatif berbasis Web Speech API JavaScript (klik Putar untuk mendengarkan).</p>
+        </div>
+        <div class="audio-buttons">
+          <button class="btn-primary" onclick="playNarration()">▶ Putar Narasi</button>
+          <button class="btn-secondary" onclick="stopNarration()">⏹ Berhenti</button>
+        </div>
+      </div>
+      <div class="transcript-box" id="narration-transcript">
+        <strong>Transkrip Narasi:</strong> "Berbeda dengan letusan eksplosif vertikal raksasa, karakteristik khas Gunung Merapi modern adalah pertumbuhan kubah lava di puncak yang tidak stabil. Ketika kubah lava runtuh akibat gravitasi atau dorongan magma, terbentuklah awan panas guguran yang meluncur menuruni lembah sungai dengan kecepatan lebih dari 100 kilometer per jam dan suhu mencapai 600 derajat Celsius. Masyarakat lereng Merapi menyebut gulungan awan piroklastik putih keabu-abuan ini sebagai wedhus gembel."
+      </div>
+
+      <!-- 2 Desain Grafis / Infografis sesuai Slide 5 & 6 -->
+      <div class="grid-2">
+        <article class="infographic-card">
+          <div class="infographic-head">
+            <span class="badge-mini">Desain Grafis 1</span>
+            <h3>4 Tingkat Status Aktivitas Gunung Merapi</h3>
+          </div>
+          <div class="status-list">
+            <div class="status-item level-1">
+              <strong>LEVEL I · NORMAL (Hijau)</strong>
+              <p>Aktivitas dasar; tidak ada gejala peningkatan tekanan magma. Wisata terbatas sesuai radius aman.</p>
+            </div>
+            <div class="status-item level-2">
+              <strong>LEVEL II · WASPADA (Kuning)</strong>
+              <p>Peningkatan kegempaan vulkanik & deformasi. Pendakian puncak ditutup; warga memantau info BPPTKG.</p>
+            </div>
+            <div class="status-item level-3">
+              <strong>LEVEL III · SIAGA (Oranye)</strong>
+              <p>Intensi erupsi meningkat nyata; ancaman awan panas meluas di alur sungai. Kelompok rentan mulai dievakuasi.</p>
+            </div>
+            <div class="status-item level-4">
+              <strong>LEVEL IV · AWAS (Merah)</strong>
+              <p>Erupsi utama berlangsung/segera terjadi. Seluruh penduduk di zona bahaya wajib mengungsi ke barak aman.</p>
+            </div>
+          </div>
+          <p class="source-caption">Sumber: Skema peringatan dini PVMBG – Badan Geologi Kementerian ESDM.</p>
+        </article>
+
+        <article class="infographic-card">
+          <div class="infographic-head">
+            <span class="badge-mini">Desain Grafis 2</span>
+            <h3>Tas Siaga Bencana & Prosedur Evakuasi Mandiri</h3>
+          </div>
+          <ul class="checklist-graphic">
+            <li><strong>1. Dokumen Penting:</strong> KK, KTP, akta kelahiran, ijazah dalam map kedap air.</li>
+            <li><strong>2. Perlindungan Napas & Mata:</strong> Masker N95/kain basah dan kacamata pelindung abu vulkanik.</li>
+            <li><strong>3. Logistik Darurat 72 Jam:</strong> Air minum kemasan, makanan siap saji, obat pribadi, dan P3K.</li>
+            <li><strong>4. Alat Komunikasi & Penerangan:</strong> Senter, baterai cadangan, peluit, dan radio/ponsel + powerbank.</li>
+            <li><strong>5. Aturan Emas Evakuasi:</strong> Jauhi lembah sungai (risiko awan panas & lahar), ikuti rambu jalur evakuasi menuju barak pengungsian resmi.</li>
+          </ul>
+          <p class="source-caption">Sumber: Buku Saku Tanggap Tangkas Tangguh Menghadapi Bencana – BNPB.</p>
+        </article>
+      </div>
+
+      <!-- Komponen Minimal: 1 Tur Virtual 360 / Eksplorasi Visual -->
+      <div class="vr-banner">
+        <div>
+          <h3>🌐 Tur Virtual & Pemantauan Visual Kawah Merapi</h3>
+          <p>Jelajahi bentang alam kubah lava dan lembah sungai Merapi melalui citra satelit 3D & laporan visual resmi:</p>
+        </div>
+        <div class="vr-links">
+          <a href="https://earth.google.com/web/search/Gunung+Merapi" target="_blank" rel="noopener" class="btn-primary">Buka Tur 3D Google Earth ↗</a>
+          <a href="https://magma.esdm.go.id/" target="_blank" rel="noopener" class="btn-secondary">Portal Resmi MAGMA Indonesia ↗</a>
+        </div>
+      </div>
+
+      <div class="section-footer">
+        <button class="btn-primary" onclick="goToSection('geospasial')">Lanjut ke Eksplorasi Geospasial →</button>
+      </div>
+    </section>
+
+    <!-- 6. EKSPLORASI GEOSPASIAL (PETA KRB LENGKAP DENGAN UNSUR KARTOGRAFI) -->
+    <section id="geospasial" class="page-section">
+      <div class="section-header">
+        <span class="anatomy-badge">Anatomi 6 · Eksplorasi Geospasial</span>
+        <h2>Peta Zonasi Kawasan Rawan Bencana (KRB) Gunung Merapi</h2>
+        <p>Aktifkan/nonaktifkan layer peta untuk membaca pola keruangan bahaya awan panas, alur sungai berhulu di puncak, dan lokasi barak pengungsian.</p>
+      </div>
+
+      <div class="geo-workspace">
+        <!-- Kontrol Layer Peta -->
+        <div class="map-controls">
+          <h3>Kontrol Layer Spasial</h3>
+          <label class="layer-toggle">
+            <input type="checkbox" id="toggle-krb3" checked onchange="toggleMapLayer('layer-krb3', this.checked)">
+            <span class="dot krb3"></span> KRB III (Sangat Berbahaya · Radius ±3–5 km)
+          </label>
+          <label class="layer-toggle">
+            <input type="checkbox" id="toggle-krb2" checked onchange="toggleMapLayer('layer-krb2', this.checked)">
+            <span class="dot krb2"></span> KRB II (Potensi Awan Panas & Aliran Massa)
+          </label>
+          <label class="layer-toggle">
+            <input type="checkbox" id="toggle-krb1" checked onchange="toggleMapLayer('layer-krb1', this.checked)">
+            <span class="dot krb1"></span> KRB I (Potensi Banjir Lahar Dingin / Hujan)
+          </label>
+          <label class="layer-toggle">
+            <input type="checkbox" id="toggle-rivers" checked onchange="toggleMapLayer('layer-rivers', this.checked)">
+            <span class="dot river"></span> Alur Sungai Berhulu di Merapi
+          </label>
+          <label class="layer-toggle">
+            <input type="checkbox" id="toggle-shelters" checked onchange="toggleMapLayer('layer-shelters', this.checked)">
+            <span class="dot shelter"></span> Titik Pos Pengamatan & Barak Aman
+          </label>
+
+          <div class="map-inspector" id="map-inspector">
+            <h4>Inspektur Objek Peta</h4>
+            <p>Klik salah satu <strong>zona KRB</strong> atau <strong>titik lokasi</strong> pada peta untuk membaca informasi geospasialnya.</p>
+          </div>
+        </div>
+
+        <!-- Kanvas Peta Kartografis dengan Judul, Arah Utara, Skala, Legenda -->
+        <div class="map-frame">
+          <div class="map-title-bar">
+            <strong>PETA ZONASI KAWASAN RAWAN BENCANA (KRB) GUNUNG MERAPI</strong>
+            <span>Koordinat Puncak: 7°32'30" LS – 110°26'30" BT (2.968 mdpl)</span>
+          </div>
+
+          <svg viewBox="0 0 600 440" class="krb-svg" role="img" aria-label="Peta Zonasi KRB Gunung Merapi">
+            <!-- Latar Topografi -->
+            <rect width="600" height="440" fill="#f1f5f9" />
+            <!-- Grid Koordinat -->
+            <g stroke="#cbd5e1" stroke-width="0.8" stroke-dasharray="4 4">
+              <line x1="150" y1="0" x2="150" y2="440" />
+              <line x1="300" y1="0" x2="300" y2="440" />
+              <line x1="450" y1="0" x2="450" y2="440" />
+              <line x1="0" y1="110" x2="600" y2="110" />
+              <line x1="0" y1="220" x2="600" y2="220" />
+              <line x1="0" y1="330" x2="600" y2="330" />
+            </g>
+
+            <!-- KRB I (Kuning - Area luas mengikuti lembah sungai) -->
+            <g id="layer-krb1" class="clickable-zone" onclick="inspectZone('KRB I (Zona Kuning)', 'Kawasan yang berpotensi terlanda banjir lahar hujan dan tertimpa hujan abu. Membentang memanjang mengikuti bantaran sungai hingga radius >15 km saat curah hujan tinggi di puncak.')">
+              <circle cx="300" cy="175" r="155" fill="#fde047" fill-opacity="0.45" stroke="#eab308" stroke-width="1.5" />
+            </g>
+
+            <!-- KRB II (Oranye - Menjorok ke sektor selatan-barat daya) -->
+            <g id="layer-krb2" class="clickable-zone" onclick="inspectZone('KRB II (Zona Oranye)', 'Kawasan yang berpotensi terlanda awan panas, aliran lava, lontaran batu pijar, dan hujan abu lebat. Penduduk wajib mengungsi apabila status aktivitas meningkat ke Level III (Siaga) atau Level IV (Awas).')">
+              <ellipse cx="290" cy="190" rx="102" ry="115" fill="#fb923c" fill-opacity="0.6" stroke="#ea580c" stroke-width="1.5" />
+            </g>
+
+            <!-- KRB III (Merah Tua - Kawasan Puncak & Alur Hulu Sungai) -->
+            <g id="layer-krb3" class="clickable-zone" onclick="inspectZone('KRB III (Zona Merah Tua)', 'Kawasan sangat berbahaya di sekitar puncak (radius ±3–5 km) serta lembah hulu sungai yang sering terlanda awan panas guguran, guguran lava, dan gas beracun. Tidak direkomendasikan untuk hunian tetap.')">
+              <circle cx="300" cy="175" r="56" fill="#dc2626" fill-opacity="0.78" stroke="#991b1b" stroke-width="2" />
+            </g>
+
+            <!-- Alur Sungai Berhulu di Merapi -->
+            <g id="layer-rivers" fill="none" stroke="#0284c7" stroke-width="3" stroke-linecap="round">
+              <!-- Kali Krasak / Bebeng (Barat Daya) -->
+              <path d="M 285 185 Q 230 245 140 365" />
+              <!-- Kali Boyong (Selatan) -->
+              <path d="M 300 190 Q 285 280 270 400" />
+              <!-- Kali Kuning (Selatan-Tenggara) -->
+              <path d="M 310 190 Q 335 285 355 400" />
+              <!-- Kali Gendol (Tenggara) -->
+              <path d="M 320 185 Q 395 255 470 375" />
+              <text x="115" y="382" fill="#0369a1" font-size="11" font-weight="700" stroke="none">Kali Krasak</text>
+              <text x="242" y="415" fill="#0369a1" font-size="11" font-weight="700" stroke="none">Kali Boyong</text>
+              <text x="345" y="415" fill="#0369a1" font-size="11" font-weight="700" stroke="none">Kali Kuning</text>
+              <text x="455" y="390" fill="#0369a1" font-size="11" font-weight="700" stroke="none">Kali Gendol</text>
+            </g>
+
+            <!-- Puncak Gunung Merapi -->
+            <polygon points="300,158 287,183 313,183" fill="#1e293b" />
+            <text x="300" y="150" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">▲ Puncak Merapi</text>
+
+            <!-- Titik Pos Pengamatan & Barak Aman -->
+            <g id="layer-shelters">
+              <g class="clickable-zone" onclick="inspectZone('Pos Pengamatan Babadan (Barat)', 'Berjarak ±4,4 km dari puncak. Memantau deformasi dan kegempaan sektor barat laut Gunung Merapi.')">
+                <circle cx="222" cy="145" r="7" fill="#16a34a" stroke="#ffffff" stroke-width="2" />
+                <text x="145" y="138" font-size="11" font-weight="700" fill="#14532d">Pos Babadan</text>
+              </g>
+              <g class="clickable-zone" onclick="inspectZone('Desa Kepuharjo / Kinahrejo (KRB III Tenggara)', 'Permukiman lereng atas dekat alur Kali Gendol (±4–5 km dari puncak). Prioritas utama evakuasi saat status Siaga/Awas.')">
+                <circle cx="352" cy="212" r="7" fill="#7f1d1d" stroke="#ffffff" stroke-width="2" />
+                <text x="363" y="215" font-size="11" font-weight="700" fill="#7f1d1d">Sektor Kali Gendol</text>
+              </g>
+              <g class="clickable-zone" onclick="inspectZone('Barak Pengungsian Glagaharjo / Pakem (Zona Aman)', 'Lokasi evakuasi di luar radius bahaya awan panas KRB III & II dengan akses jalan utama.')">
+                <rect x="385" y="315" width="14" height="14" rx="3" fill="#15803d" stroke="#ffffff" stroke-width="2" />
+                <text x="404" y="326" font-size="11" font-weight="700" fill="#14532d">Barak Aman</text>
+              </g>
+            </g>
+
+            <!-- Arah Utara (Kompas Kartografis) -->
+            <g transform="translate(545, 45)">
+              <circle cx="0" cy="0" r="22" fill="#ffffff" stroke="#334155" stroke-width="1.5" />
+              <polygon points="0,-15 -5,4 0,0 5,4" fill="#dc2626" />
+              <polygon points="0,15 -5,-4 0,0 5,-4" fill="#64748b" />
+              <text x="0" y="-25" text-anchor="middle" font-size="11" font-weight="800" fill="#0f172a">U</text>
+            </g>
+
+            <!-- Skala Grafis & Numerik -->
+            <g transform="translate(20, 405)">
+              <rect x="-6" y="-18" width="165" height="32" rx="4" fill="#ffffff" fill-opacity="0.9" stroke="#94a3b8" />
+              <rect x="0" y="-4" width="50" height="6" fill="#0f172a" />
+              <rect x="50" y="-4" width="50" height="6" fill="#ffffff" stroke="#0f172a" />
+              <text x="0" y="-8" font-size="9" font-weight="700" fill="#0f172a">0</text>
+              <text x="45" y="-8" font-size="9" font-weight="700" fill="#0f172a">5</text>
+              <text x="93" y="-8" font-size="9" font-weight="700" fill="#0f172a">10 km</text>
+              <text x="0" y="11" font-size="9" font-weight="600" fill="#334155">Skala 1 : 100.000 (Skematis)</text>
+            </g>
+          </svg>
+
+          <p class="source-caption">
+            Sumber: Adaptasi Peta Kawasan Rawan Bencana Gunung Api Merapi – PVMBG, Badan Geologi Kementerian ESDM.
+          </p>
+        </div>
+      </div>
+
+      <div class="section-footer">
+        <button class="btn-primary" onclick="goToSection('aktivitas')">Lanjut ke Aktivitas Investigasi →</button>
+      </div>
+    </section>
+
+    <!-- 7. AKTIVITAS / INVESTIGASI SPASIAL BERBASIS BUKTI -->
+    <section id="aktivitas" class="page-section">
+      <div class="section-header">
+        <span class="anatomy-badge">Anatomi 7 · Aktivitas & Investigasi Spasial</span>
+        <h2>Studi Kasus: Pengambilan Keputusan Mitigasi Berbasis Bukti</h2>
+        <p>Skenario: BPPTKG menaikkan status Gunung Merapi menjadi <strong>Level III (Siaga)</strong> disertai curah hujan lebat di puncak. Analisislah kondisi 3 wilayah berikut dan tentukan tindakan mitigasi paling tepat!</p>
+      </div>
+
+      <div class="investigation-card">
+        <div class="scenario-case">
+          <h3>Kasus Wilayah B: Permukiman di Bantaran Kali Gendol (Jarak 11 km dari Puncak, Zona KRB I)</h3>
+          <p>
+            <strong>Bukti Spasial:</strong> Lokasi berada di luar jangkauan kubah lava puncak, tetapi rumah warga berdiri hanya 25 meter dari tebing alur Kali Gendol yang berhulu langsung di puncak Merapi. Radar cuaca menunjukkan hujan lebat di puncak selama 2 jam berturut-turut.
+          </p>
+          <label for="decision-select"><strong>Pilih Keputusan Tindakan Mitigasi Terbaik:</strong></label>
+          <select id="decision-select" class="form-select">
+            <option value="">-- Pilih keputusan berbasis bukti geospasial --</option>
+            <option value="A">A. Tetap bertahan di rumah karena jarak 11 km aman dari semua jenis bahaya Merapi.</option>
+            <option value="B">B. Segera menjauhi bantaran sungai dan mengungsi ke tempat lebih tinggi karena berisiko banjir lahar hujan.</option>
+            <option value="C">C. Menyeberangi jembatan sungai untuk melihat debit air dari dekat.</option>
+          </select>
+
+          <label for="evidence-arg"><strong>Tuliskan Argumen Geografis Singkat Anda:</strong></label>
+          <textarea id="evidence-arg" rows="3" placeholder="Contoh: Karena Kali Gendol berhulu di puncak Merapi yang penuh endapan material vulkanik, hujan lebat memicu aliran lahar dingin..."></textarea>
+
+          <button class="btn-primary" onclick="evaluateInvestigation()">Periksa Analisis Spasial</button>
+          <div id="investigation-feedback" class="feedback-box hidden"></div>
+        </div>
+      </div>
+
+      <div class="section-footer">
+        <button class="btn-primary" onclick="goToSection('evaluasi')">Lanjut ke Evaluasi HOTS →</button>
+      </div>
+    </section>
+
+    <!-- 8. EVALUASI INTERAKTIF & UMPAN BALIK OTOMATIS -->
+    <section id="evaluasi" class="page-section">
+      <div class="section-header">
+        <span class="anatomy-badge">Anatomi 8 · Evaluasi</span>
+        <h2>Uji Pemahaman Geografi Kebencanaan (5 Soal HOTS)</h2>
+        <p>Jawab seluruh pertanyaan berikut untuk mengukur ketercapaian tujuan pembelajaran (KKM: 80).</p>
+      </div>
+
+      <form id="quiz-form" class="quiz-container">
+        <!-- Soal dirender otomatis oleh script.js -->
+      </form>
+
+      <div class="quiz-actions">
+        <button type="button" class="btn-primary" onclick="submitQuiz()">Kirim Jawaban & Lihat Skor</button>
+        <button type="button" class="btn-secondary" onclick="resetQuiz()">Ulangi Kuis</button>
+      </div>
+
+      <div id="quiz-result" class="result-panel hidden"></div>
+
+      <div class="section-footer">
+        <button class="btn-primary" onclick="goToSection('referensi')">Lanjut ke Referensi & Atribusi →</button>
+      </div>
+    </section>
+
+    <!-- 9. REFERENSI, SUMBER DATA & CATATAN VERIFIKASI AI -->
+    <section id="referensi" class="page-section">
+      <div class="section-header">
+        <span class="anatomy-badge">Anatomi 9 · Referensi & Atribusi</span>
+        <h2>Daftar Sumber Resmi, Atribusi & Verifikasi Konten</h2>
+      </div>
+
+      <div class="ref-card">
+        <h3>A. Daftar Sumber Data & Pustaka Geografi</h3>
+        <ol class="ref-list">
+          <li>Balai Penyelidikan dan Pengembangan Teknologi Kebencanaan Geologi (BPPTKG) – PVMBG, Badan Geologi Kementerian ESDM. <em>Data Pemantauan Aktivitas dan Peta Kawasan Rawan Bencana Gunung Merapi</em>. Diakses melalui <a href="https://magma.esdm.go.id/" target="_blank" rel="noopener">magma.esdm.go.id</a>.</li>
+          <li>Badan Nasional Penanggulangan Bencana (BNPB). <em>Buku Saku Tanggap Tangkas Tangguh Menghadapi Bencana</em> & Portal Kajian Risiko Bencana <a href="https://inarisk.bnpb.go.id/" target="_blank" rel="noopener">inarisk.bnpb.go.id</a>.</li>
+          <li>Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi. <em>Buku Panduan Guru dan Siswa Geografi untuk SMA/MA Kelas XI (Mitigasi dan Adaptasi Kebencanaan)</em>.</li>
+        </ol>
+
+        <h3>B. Atribusi Media & Komponen Website</h3>
+        <ul class="ref-list">
+          <li><strong>Peta Kartografis KRB Merapi:</strong> Ilustrasi vektor SVG edukatif diadaptasi dari zonasi KRB I–III resmi PVMBG (skala skematis untuk pembelajaran kelas).</li>
+          <li><strong>Audio Narasi:</strong> Sintesis suara browser (Web Speech API) dengan naskah edukasi asli penyusun modul.</li>
+          <li><strong>Catatan Pemanfaatan AI Terverifikasi:</strong> AI digunakan sebagai asisten penyusunan draf struktur kode HTML/CSS/JS dan butir soal HOTS; seluruh istilah vulkanologi, klasifikasi level status PVMBG, dan zonasi KRB telah diverifikasi ulang terhadap publikasi resmi BPPTKG dan BNPB.</li>
+        </ul>
+      </div>
+
+      <div class="section-footer">
+        <button class="btn-primary" onclick="goToSection('profil')">Lanjut ke Profil Pengembang →</button>
+      </div>
+    </section>
+
+    <!-- 10. PROFIL PENGEMBANG -->
+    <section id="profil" class="page-section">
+      <div class="section-header">
+        <span class="anatomy-badge">Anatomi 10 · Profil Pengembang</span>
+        <h2>Transparansi Penulis & Informasi Kontak</h2>
+      </div>
+
+      <div class="profile-card">
+        <div class="avatar-circle">GM</div>
+        <div>
+          <h3>Tim Pengembang Media Pembelajaran Geografi</h3>
+          <p><strong>Mata Kuliah:</strong> Media Pembelajaran Geografi dan Literasi Digital (Media Berbasis Web)</p>
+          <p><strong>Sasaran Pengguna:</strong> Peserta Didik SMA Kelas XI (Kurikulum Merdeka – Fase F)</p>
+          <p><strong>Lingkungan Pengembangan:</strong> Visual Studio Code (HTML5, CSS3, Vanilla JavaScript) · Localhost</p>
+          <p><strong>Kontak Umpan Balik:</strong> <a href="mailto:media.geografi@kampus.ac.id">media.geografi@kampus.ac.id</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
